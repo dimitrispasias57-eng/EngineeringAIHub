@@ -2,7 +2,11 @@
 
 [![Test Hub](https://github.com/dimitrispasias57-eng/EngineeringAIHub/actions/workflows/test.yml/badge.svg)](https://github.com/dimitrispasias57-eng/EngineeringAIHub/actions/workflows/test.yml) · [Open the public workbench](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/hub.html) · [Recorded walkthrough](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/assets/hub.mp4)
 
-## Public evaluation
+## Compatibility with the revised Copilot
+
+The full deterministic path now passes all 30 previously frozen integration cases, including “Please define coefficient of performance.” That example had already selected the correct application; the downstream assistant now supplies the note. The optional local model path passed 14/30. The original deterministic regression remains 18/18. All four adapters ran, all four downloaded reports matched and the pressure profile matched 51 native reference points. The check used isolated local service ports and the existing Hub implementation. [Per-case evidence](evaluations/career_results.json)
+
+## Earlier public evaluation
 
 The revised deterministic router recognises pipe geometry requests and returns an invalid-input error for a zero diameter. It passed all 18 original cases. On 30 separately frozen requests, deterministic mode returned the expected application and final status 29 times, compared with 14 for the local model. The deterministic miss selected the Copilot correctly, but its downstream rules declined “Please define coefficient of performance.” Mode comparisons include downstream execution. Run `python -m evaluations.public` with the native services available. [Frozen cases](evaluations/public_cases.json) · [Per-case evidence](evaluations/public_results.json)
 

@@ -12,6 +12,10 @@
 
 [Pipeline comparison screenshot](pipeline.png) · [Cooling comparison screenshot](cooling.png)
 
+## December integration study
+
+Using the revised Copilot, deterministic routing and downstream execution passed 30/30 on the earlier 30-case set. The optional local model passed 14/30. The change restored a definition the downstream rules had declined. The Hub router itself was unchanged. [Evidence](../evaluations/career_results.json)
+
 ## Industry CV bullets
 
 - Built a local FastAPI orchestration workbench with four allowlisted adapters spanning an installed scientific solver, two HTTP applications and a versioned public evidence archive.

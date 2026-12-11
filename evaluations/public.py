@@ -26,7 +26,9 @@ def evaluate(filename, modes):
 if __name__ == "__main__":
     report = {"original_regression": evaluate("cases.json", ["deterministic"]),
               "fresh": evaluate("public_cases.json", ["deterministic", "local-model"])}
-    (ROOT / "public_results.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    output = ROOT / "output"
+    output.mkdir(exist_ok=True)
+    (output / "public_results.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     for suite, modes in report.items():
         for mode, r in modes.items():
             print(suite, mode, r["passed"], "/", r["total"])
