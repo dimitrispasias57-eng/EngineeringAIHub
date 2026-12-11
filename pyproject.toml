@@ -1,0 +1,17 @@
+[project]
+name = "engineering-ai-hub"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["fastapi==0.166.0","uvicorn==0.56.0","h2pipebench @ git+https://github.com/dimitrispasias57-eng/H2PipeBench.git@b95e52530df0f3d00df43bb0e134027cfa3948bf#subdirectory=vendor/h2pipebench"]
+[project.optional-dependencies]
+test = ["pytest","pytest-cov","httpx2"]
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+include = ["hub*"]
+[tool.setuptools.package-data]
+hub = ["static/*","data/*"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
