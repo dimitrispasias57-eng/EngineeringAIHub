@@ -1,5 +1,90 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Engineering AI Hub</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script></head><body>
-<header><strong>Engineering AI Hub</strong><nav><a href="#workbench">Workbench</a><a href="#history">Run history</a><a href="/docs">API</a></nav></header>
-<main><div class="top"><div><h1>Engineering workbench</h1><p>Run a scientific application and inspect its evidence.</p></div><button id="refresh" class="quiet">Refresh availability</button></div><section id="cards" aria-label="Applications"></section>
-<div class="workspace" id="workbench"><section class="panel"><h2>Run a request</h2><form id="form"><label>Engineering question<textarea id="question" required maxlength="2000">Compare cooling strategies for normal operation at seed 57.</textarea></label><div class="fields"><label>Application<select id="tool"><option value="">Automatic selection</option></select></label><label>Routing mode<select id="mode"><option value="deterministic">Deterministic</option><option value="local-model">Local language model</option></select></label></div><div class="fields" id="params"></div><p id="limits"></p><button id="run">Execute request →</button></form></section>
-<section class="panel results"><div class="panelhead"><h2>Result</h2><a id="download" hidden>Download report</a></div><div id="output" aria-live="polite">Results appear here after execution.</div><div id="plot" hidden><label>Plot series<select id="series"></select></label><canvas id="chart" width="720" height="230" aria-label="Result plot"></canvas><div id="readout"></div><input id="sample" type="range" min="0" aria-label="Inspect plot sample"></div><div id="sources"></div></section></div><section class="panel" id="history"><h2>Run history</h2><div id="runs"></div></section></main></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Engineering AI Hub</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>Engineering AI Hub</strong>
+      <nav>
+        <a href="#workbench">Workbench</a><a href="#history">Run history</a
+        ><a href="/docs">API</a>
+      </nav>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <h1>Engineering workbench</h1>
+          <p>Run a scientific application and inspect its evidence.</p>
+        </div>
+        <button id="refresh" class="quiet">Refresh availability</button>
+      </div>
+      <section id="cards" aria-label="Applications"></section>
+      <div class="workspace" id="workbench">
+        <section class="panel">
+          <h2>Run a request</h2>
+          <form id="form">
+            <label
+              >Engineering question<textarea
+                id="question"
+                required
+                maxlength="2000"
+              >
+Compare cooling strategies for normal operation at seed 57.</textarea
+              >
+            </label>
+            <div class="fields">
+              <label
+                >Application<select id="tool">
+                  <option value="">Automatic selection</option>
+                </select></label
+              ><label
+                >Routing mode<select id="mode">
+                  <option value="deterministic">Deterministic</option>
+                  <option value="local-model">Local language model</option>
+                </select></label
+              >
+            </div>
+            <div class="fields" id="params"></div>
+            <p id="limits"></p>
+            <button id="run">Execute request →</button>
+          </form>
+        </section>
+        <section class="panel results">
+          <div class="panelhead">
+            <h2>Result</h2>
+            <a id="download" hidden>Download report</a>
+          </div>
+          <div id="output" aria-live="polite">
+            Results appear here after execution.
+          </div>
+          <div id="plot" hidden>
+            <label>Plot series<select id="series"></select></label
+            ><canvas
+              id="chart"
+              width="720"
+              height="230"
+              aria-label="Result plot"
+            ></canvas>
+            <div id="readout"></div>
+            <input
+              id="sample"
+              type="range"
+              min="0"
+              aria-label="Inspect plot sample"
+            />
+          </div>
+          <div id="sources"></div>
+        </section>
+      </div>
+      <section class="panel" id="history">
+        <h2>Run history</h2>
+        <div id="runs"></div>
+      </section>
+    </main>
+  </body>
+</html>

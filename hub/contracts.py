@@ -1,20 +1,25 @@
 from dataclasses import dataclass
 from typing import Callable
+
 from pydantic import BaseModel, ConfigDict, Field
+
 
 class Schema(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+
 
 class Metric(Schema):
     label: str
     value: float
     unit: str
 
+
 class Series(Schema):
     label: str
     x_unit: str
     y_unit: str
-    points: list[tuple[float,float]] = Field(min_length=1)
+    points: list[tuple[float, float]] = Field(min_length=1)
+
 
 class Output(Schema):
     summary: str
@@ -23,6 +28,7 @@ class Output(Schema):
     details: dict = {}
     citations: list[str] = []
     action: str = "ok"
+
 
 @dataclass(frozen=True)
 class Tool:
@@ -33,4 +39,3 @@ class Tool:
     version: str
     limitation: str
     source: str
-
