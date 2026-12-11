@@ -1,5 +1,13 @@
 # Engineering AI Hub
 
+[![Test Hub](https://github.com/dimitrispasias57-eng/EngineeringAIHub/actions/workflows/test.yml/badge.svg)](https://github.com/dimitrispasias57-eng/EngineeringAIHub/actions/workflows/test.yml) · [Open the public workbench](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/hub.html) · [Recorded walkthrough](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/assets/hub.mp4)
+
+## Public evaluation
+
+The revised deterministic router recognises pipe geometry requests and returns an invalid-input error for a zero diameter. It passed all 18 original cases. On 30 separately frozen requests, deterministic mode returned the expected application and final status 29 times, compared with 14 for the local model. The deterministic miss selected the Copilot correctly, but its downstream rules declined “Please define coefficient of performance.” Mode comparisons include downstream execution. Run `python -m evaluations.public` with the native services available. [Frozen cases](evaluations/public_cases.json) · [Per-case evidence](evaluations/public_results.json)
+
+The browser edition runs the public pipeline solver, ThermoAI, the deterministic Copilot and the checksum-verified microscopy archive in an isolated worker. The native API below supports optional local model routing and a local run history. [Licence](LICENSE)
+
 Operate independent scientific applications from one local workbench. Start with a question, supply missing measurements through the form, and download the result with its inputs, units, source and timestamp. The Hub owns the routing, validation and reporting. The original applications own their scientific calculations.
 
 ![Live cooling comparison in the engineering workbench](career/cooling.png)

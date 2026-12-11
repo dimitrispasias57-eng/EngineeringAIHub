@@ -7,7 +7,7 @@ from .adapters.transport import call
 from .registry import TOOLS
 
 PATTERNS = {
-    "pipeline": r"hydrogen|pipeline|pressure drop|h2pipebench",
+    "pipeline": r"hydrogen|pipeline|pressure drop|h2pipebench|\bpipe\s+(?:(?:inside|inner)\s+)?(?:diameter|length)\b",
     "cooling": r"thermoai|cooling strateg|data cent(?:re|er)|heatwave|cooling failure|temperature forecast",
     "microscopy": r"microstructai|microscopy|segmentation|red blood|cell image|otsu|local gaussian",
     "copilot": r"copilot|\bkwh\b|electrical energy|coefficient of performance|electricity|heat removal",

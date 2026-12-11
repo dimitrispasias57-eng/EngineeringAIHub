@@ -122,7 +122,7 @@ def test_validate_public_solver():
 
 
 def test_llm_failure():
-    with patch("hub.app.model_route", side_effect=TimeoutError):
+    with patch("hub.workbench.model_route", side_effect=TimeoutError):
         assert (
             run("compare cooling strategies", mode="local-model")["status"]
             == "unavailable"
